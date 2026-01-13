@@ -4,10 +4,10 @@ vim.lsp.config("lua_ls", {
 		Lua = {
 			runtime = { version = "LuaJIT" },
 			diagnostics = { globals = { "vim" } },
-			workspace = {
-				checkThirdParty = false,
-				library = vim.api.nvim_get_runtime_file("", true),
-			},
+			-- workspace = {
+			-- 	checkThirdParty = false,
+			-- 	library = { vim.env.VIMRUNTIME },
+			-- },
 			telemetry = { enable = false },
 		},
 	},
