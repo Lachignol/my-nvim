@@ -26,7 +26,7 @@ vim.pack.add({
 	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
 	{ src = "https://github.com/chentoast/marks.nvim" },
 	{ src = "https://github.com/echasnovski/mini.clue" },
-	{ src = "git@github.com:Lachignol/test-plugin.nvim.git" },
+	-- { src = "git@github.com:Lachignol/test-plugin.nvim.git" },
 
 
 

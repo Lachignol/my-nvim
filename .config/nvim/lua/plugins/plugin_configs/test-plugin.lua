@@ -1,3 +1,4 @@
+vim.opt.runtimepath:append(" ~/coding-lab/plugin-nvim/")
 require("test-plugin").setup({
 	-- Message de salutation par défaut
 	default_greeting = "Hello",
