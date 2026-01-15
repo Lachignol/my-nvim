@@ -17,4 +17,6 @@ require("boilerplate").setup({
 	-- 	hello = "<leader>tss",
 	-- 	custom_hello = "<leader>tcs",
 	-- }
+	-- artist = "test",
+	-- artist = "Pit baccardi"
 })

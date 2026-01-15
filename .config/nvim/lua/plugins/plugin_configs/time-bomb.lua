@@ -10,4 +10,7 @@ require("time-bomb").setup({
 	number_cycle = 4,
 	-- Activer les keymaps par default ou non par default a oui
 	enable_default_keymaps = true,
+	-- style opts "game" "fire" par default "normal"
+	style = "game"
+
 })
