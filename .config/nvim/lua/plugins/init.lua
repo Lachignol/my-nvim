@@ -26,7 +26,7 @@ vim.pack.add({
 	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
 	{ src = "https://github.com/chentoast/marks.nvim" },
 	{ src = "https://github.com/echasnovski/mini.clue" },
-	-- { src = "git@github.com:Lachignol/test-plugin.nvim.git" },
+	-- { src = "https://github.com/Lachignol/time-bomb.nvim" },
 
 
 
@@ -52,4 +52,5 @@ require("plugins.plugin_configs.cmdline")
 require("plugins.plugin_configs.starter")
 require("plugins.plugin_configs.marks")
 require("plugins.plugin_configs.nvim-tree")
-require("plugins.plugin_configs.test-plugin")
+require("plugins.plugin_configs.time-bomb")
+require("plugins.plugin_configs.boilerplate")
