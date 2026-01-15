@@ -8,4 +8,6 @@ require("time-bomb").setup({
 	long_pause_timer = 0.07,
 	-- Nombre de cycles avant long_pause_timer
 	number_cycle = 4,
+	-- Activer les keymaps par default ou non par default a oui
+	enable_default_keymaps = true,
 })
