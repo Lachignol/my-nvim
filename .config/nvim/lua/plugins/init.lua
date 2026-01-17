@@ -26,11 +26,13 @@ vim.pack.add({
 	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
 	{ src = "https://github.com/chentoast/marks.nvim" },
 	{ src = "https://github.com/echasnovski/mini.clue" },
-	-- { src = "https://github.com/Lachignol/time-bomb.nvim" },
+	{ src = "https://github.com/Lachignol/time-bomb.nvim" },
+
 
 
 
 })
+
 
 -- Charger config plugins une fois installés
 require("plugins.plugin_configs.mini_pick")
@@ -53,4 +55,4 @@ require("plugins.plugin_configs.starter")
 require("plugins.plugin_configs.marks")
 require("plugins.plugin_configs.nvim-tree")
 require("plugins.plugin_configs.time-bomb")
-require("plugins.plugin_configs.boilerplate")
+-- require("plugins.plugin_configs.boilerplate")
