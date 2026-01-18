@@ -18,6 +18,8 @@ require("mason-tool-installer").setup({
 		"typescript-language-server",
 		"clangd",
 		"tinymist",
+		"gopls",
+		"tree-sitter-cli",
 	},
 	run_on_start = true,
 	auto_update = false,
@@ -33,6 +35,7 @@ require("mason-lspconfig").setup({
 		"ts_ls",
 		"clangd",
 		"tinymist",
+		"gopls",
 	},
 	automatic_enable = true, -- Active automatiquement les LSP
 })
