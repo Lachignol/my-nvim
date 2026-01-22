@@ -1,6 +1,6 @@
 vim.pack.add({
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
-	{ src = "https://github.com/folke/lazydev.nvim",                       ft = "lua" },
+	-- { src = "https://github.com/folke/lazydev.nvim",                       ft = "lua" },
 	{ src = "https://github.com/mason-org/mason.nvim" },
 	{ src = "https://github.com/mason-org/mason-lspconfig.nvim" },
 	{ src = "https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim" },
@@ -12,9 +12,9 @@ vim.pack.add({
 })
 
 -- lsp avec config specifique
-require("lsp.plugins.lazydev")
+-- require("lsp.plugins.lazydev")
 -- plus besoin avec lazydev pour lua
--- require("lsp.specifique_lsp.lua")
+require("lsp.specifique_lsp.lua")
 require("lsp.specifique_lsp.clangd")
 -- Installation et activation de tout les lsp avec Mason
 require("lsp.plugins.mason")
