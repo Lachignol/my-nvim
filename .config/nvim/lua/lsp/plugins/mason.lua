@@ -18,8 +18,9 @@ require("mason-tool-installer").setup({
 		"typescript-language-server",
 		"clangd",
 		"tinymist",
-		-- "gopls",
-		"tree-sitter-cli",
+		"gopls",
+		-- a l'ecole 42 comme libc date de clovis faire a la main :MasonInstall tree-sitter-cli@v0.24.7
+		-- "tree-sitter-cli",
 	},
 	run_on_start = true,
 	auto_update = false,
@@ -35,7 +36,7 @@ require("mason-lspconfig").setup({
 		"ts_ls",
 		"clangd",
 		"tinymist",
-		-- "gopls",
+		"gopls",
 	},
 	automatic_enable = true, -- Active automatiquement les LSP
 })

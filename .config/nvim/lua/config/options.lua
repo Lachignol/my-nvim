@@ -1,6 +1,5 @@
 vim.opt.number = true             -- Active les numéros absolus globalement
 vim.opt.relativenumber = true     -- Active les numéros relatifs globalement
-vim.opt.expandtab = false
 vim.opt.cursorline = true         -- Highlight the current line
 vim.opt.clipboard = "unnamedplus" -- on utilise le presse papier du système par défaut
 vim.opt.signcolumn = "yes"

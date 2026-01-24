@@ -8,7 +8,7 @@ vim.pack.add({
 	{ src = "https://github.com/L3MON4D3/LuaSnip" },
 	{ src = "https://github.com/rafamadriz/friendly-snippets" },
 	-- pour treesitter decommenter
-	-- { src = "https://github.com/nvim-treesitter/nvim-treesitter" },
+	{ src = "https://github.com/nvim-treesitter/nvim-treesitter" },
 })
 
 -- lsp avec config specifique
@@ -26,4 +26,4 @@ require("lsp.plugins.luasnip")
 require("lsp.plugins.lsp_signature")
 
 -- pour treesitter decommenter
--- require("lsp.plugins.treesitter")
+require("lsp.plugins.treesitter")
