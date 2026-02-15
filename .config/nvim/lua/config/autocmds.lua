@@ -59,18 +59,3 @@ vim.api.nvim_create_autocmd("FileType", {
 		vim.opt_local.formatoptions:remove({ "c", "r", "o" })
 	end,
 })
-
--- -- Efface la ligne de commande intelligemment
--- vim.api.nvim_create_autocmd("CmdlineLeave", {
--- 	pattern = ":",
--- 	callback = function()
--- 		-- Efface après un court délai pour permettre de voir les messages
--- 		vim.defer_fn(function()
--- 			-- Vérifie si un message d'erreur est affiché
--- 			local last_msg = vim.fn.execute('messages'):match('[^\n]*$')
--- 			if last_msg and not last_msg:match('Error') then
--- 				vim.cmd('echo ""')
--- 			end
--- 		end, 800) -- 800ms de délai
--- 	end,
--- })

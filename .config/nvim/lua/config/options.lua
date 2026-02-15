@@ -37,5 +37,5 @@ vim.opt.termguicolors = true
 
 
 ----------------------CMDLINE--------------------
--- Masquer la ligne de commande quand elle n'est pas utilisée
-vim.o.cmdheight = 0
+-- affiche les mode insert visual
+-- vim.opt.showmode = false
