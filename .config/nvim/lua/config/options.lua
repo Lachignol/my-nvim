@@ -4,6 +4,8 @@ vim.opt.cursorline = true         -- Highlight the current line
 vim.opt.clipboard = "unnamedplus" -- on utilise le presse papier du système par défaut
 vim.opt.signcolumn = "yes"
 vim.opt.winborder = "rounded"
+-- vim.opt.colorcolumn = "80"        -- affiche une ligne vertical de reference
+vim.opt.fillchars = { eob = " " } -- Pas de ~ sur lignes vides
 -- Utiliser des tabulations réelles (physiques) pour la touche Tab
 vim.opt.expandtab = false
 -- -- Active lazyredraw pour réduire le nombre de redraws inutiles
@@ -33,5 +35,7 @@ vim.opt.swapfile = false
 -- activation des couleurs dans neovim
 vim.opt.termguicolors = true
 
+
+----------------------CMDLINE--------------------
 -- Masquer la ligne de commande quand elle n'est pas utilisée
 vim.o.cmdheight = 0

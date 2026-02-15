@@ -12,7 +12,7 @@ vim.pack.add({
 	{ src = "https://github.com/akinsho/git-conflict.nvim" },
 	{ src = "https://github.com/nvim-tree/nvim-tree.lua" },
 	{ src = "https://github.com/barrett-ruth/live-server.nvim" },
-	{ src = "https://github.com/m4xshen/autoclose.nvim" },
+	{ src = "https://github.com/windwp/nvim-autopairs" },
 	{ src = "https://github.com/tris203/precognition.nvim" },
 	{ src = "https://github.com/ThePrimeagen/vim-be-good" },
 	{ src = "https://github.com/nvzone/typr" },
@@ -48,7 +48,7 @@ require("plugins.plugin_configs.terminal")
 require("plugins.plugin_configs.hardtime")
 require("plugins.plugin_configs.git_conflict")
 require("plugins.plugin_configs.live-server")
-require("plugins.plugin_configs.autoclose")
+require("plugins.plugin_configs.autopairs")
 require("plugins.plugin_configs.precognition")
 require("plugins.plugin_configs.typr")
 require("plugins.plugin_configs.smear_cursor")
