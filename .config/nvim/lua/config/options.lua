@@ -32,3 +32,6 @@ vim.opt.swapfile = false
 ----------------------COLORS--------------------
 -- activation des couleurs dans neovim
 vim.opt.termguicolors = true
+
+-- Masquer la ligne de commande quand elle n'est pas utilisée
+vim.o.cmdheight = 0

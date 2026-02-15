@@ -20,7 +20,7 @@ require("mason-tool-installer").setup({
 		"tinymist",
 		"gopls",
 		-- a l'ecole 42 comme libc date de clovis faire a la main :MasonInstall tree-sitter-cli@v0.24.7
-		-- "tree-sitter-cli",
+		"tree-sitter-cli",
 	},
 	run_on_start = true,
 	auto_update = false,
