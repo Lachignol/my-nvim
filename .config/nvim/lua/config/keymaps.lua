@@ -148,8 +148,7 @@ vim.keymap.set(
 )
 
 -- Permet de faire esc dans le terminal
-vim.keymap.set('t', '', "")
-vim.keymap.set('t', '', "")
+vim.keymap.set('t', '<Esc>', '<C-\\><C-n>', { desc = "Sortir du terminal" })
 
 -- Ferme la quicklist
 vim.keymap.set('n', '<leader>cq', ':cclose | lclose<CR>', {
