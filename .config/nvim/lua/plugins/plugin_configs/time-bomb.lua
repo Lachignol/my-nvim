@@ -3,7 +3,7 @@ require("time-bomb").setup({
 	-- enable_default_keymaps = true,
 	-- position = {
 	-- 	layout = "bottom-left",
-	-- 	margin = { top = 2, right = 0 },
+	-- 	margin = { x = 10, y = 10 },
 	--
 	--
 	-- },
