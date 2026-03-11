@@ -2,18 +2,18 @@
 require("time-bomb").setup({
 	-- enable_default_keymaps = true,
 	-- position = {
-	-- 	layout = "bottom-left",
-	-- 	margin = { x = 10, y = 10 },
+	-- 	layout = "top-left",
+	-- 	margin = { x = 0, y = 1 },
 	--
 	--
 	-- },
 	-- pomodoro_cycles = {
-	-- 	{ title = "Work",        time = "25", style = "mama-lova" },
-	-- 	{ title = "Short-Break", time = "5",  style = "cyberpunk" },
-	-- 	{ title = "Work",        time = "25", style = "fire" },
-	-- 	{ title = "Short-Break", time = "5",  style = "dots" },
-	-- 	{ title = "Work",        time = "25", style = "music" },
-	-- 	{ title = "Long-Break",  time = "1",  style = "normal" },
+	-- 	{ title = "Work",        time = "1", style = "mama-lova" },
+	-- 	{ title = "Short-Break", time = "1", style = "normal" },
+	-- 	{ title = "Work",        time = "1", style = "fire" },
+	-- 	{ title = "Short-Break", time = "1", style = "casino" },
+	-- 	{ title = "Work",        time = "1", style = "gta" },
+	-- 	{ title = "Long-Break",  time = "1", style = "zombie" },
 	-- },
 	-- timer_color = "lime",
 	-- enable_notification = true,
