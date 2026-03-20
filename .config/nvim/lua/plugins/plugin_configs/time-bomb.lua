@@ -8,7 +8,7 @@ require("time-bomb").setup({
 	--
 	-- },
 	pomodoro_cycles = {
-		{ title = "Work",        time = "25", style = "fire" },
+		{ title = "Work",        time = "25", style = "mama-lova" },
 		{ title = "Short-Break", time = "5",  style = "normal" },
 		{ title = "Work",        time = "25", style = "fire" },
 		{ title = "Short-Break", time = "5",  style = "normal" },
