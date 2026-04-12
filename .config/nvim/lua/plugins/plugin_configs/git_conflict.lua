@@ -8,24 +8,24 @@ require('git-conflict').setup({
 vim.api.nvim_del_user_command('GitConflictListQf')
 -- Keymaps
 -- Fonction personel pour ajouter les conflit dans la quickfix
-vim.keymap.set('n', '<leader>lgc', '<cmd>GitConflicts<cr>',
+vim.keymap.set('n', '<leader>gcl', '<cmd>GitConflicts<cr>',
 	{ desc = '(GIT) List ALL conflicts' })
--- Navigation fichiers (quickfix)
-vim.keymap.set('n', ']q', '<cmd>cnext<cr>zz',
-	{ desc = '(GIT) File next conflict ' })
-vim.keymap.set('n', '[q', '<cmd>cprev<cr>zz',
-	{ desc = '(GIT) File previous conflict' })
--- Navigation conflits (dans le fichier)
-vim.keymap.set('n', ']x', '<cmd>GitConflictNextConflict<cr>',
-	{ desc = '(GIT) Next conflict' })
-vim.keymap.set('n', '[x', '<cmd>GitConflictPrevConflict<cr>',
-	{ desc = '(GIT) Previous conflict' })
+-- -- Navigation fichiers (quickfix)
+-- vim.keymap.set('n', ']q', '<cmd>cnext<cr>zz',
+-- 	{ desc = '(GIT) File next conflict ' })
+-- vim.keymap.set('n', '[q', '<cmd>cprev<cr>zz',
+-- 	{ desc = '(GIT) File previous conflict' })
+-- -- Navigation conflits (dans le fichier)
+-- vim.keymap.set('n', ']x', '<cmd>GitConflictNextConflict<cr>',
+-- 	{ desc = '(GIT) Next conflict' })
+-- vim.keymap.set('n', '[x', '<cmd>GitConflictPrevConflict<cr>',
+-- 	{ desc = '(GIT) Previous conflict' })
 -- Résolution
-vim.keymap.set('n', '<leader>co', '<cmd>GitConflictChooseOurs<cr>',
+vim.keymap.set('n', '<leader>gco', '<cmd>GitConflictChooseOurs<cr>',
 	{ desc = '(GIT) Keep our version' })
-vim.keymap.set('n', '<leader>ct', '<cmd>GitConflictChooseTheirs<cr>',
+vim.keymap.set('n', '<leader>gct', '<cmd>GitConflictChooseTheirs<cr>',
 	{ desc = '(GIT) Keep there version' })
-vim.keymap.set('n', '<leader>cb', '<cmd>GitConflictChooseBoth<cr>',
+vim.keymap.set('n', '<leader>gcb', '<cmd>GitConflictChooseBoth<cr>',
 	{ desc = '(GIT) Keep both' })
-vim.keymap.set('n', '<leader>cn', '<cmd>GitConflictChooseNone<cr>',
+vim.keymap.set('n', '<leader>gcn', '<cmd>GitConflictChooseNone<cr>',
 	{ desc = '(GIT) Keep none' })

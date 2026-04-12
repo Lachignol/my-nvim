@@ -5,6 +5,10 @@ require('mini.clue').setup({
 		{ mode = 'x', keys = '<Leader>' },
 		-- Clés g pour grep/mini.pick
 		{ mode = 'n', keys = 'g' },
+		-- Clés [
+		{ mode = 'n', keys = '[' },
+		-- Clés ]
+		{ mode = 'n', keys = ']' },
 		-- Complétion intégrée
 		{ mode = 'i', keys = '<C-x>' },
 		-- -- Mode fenetre
