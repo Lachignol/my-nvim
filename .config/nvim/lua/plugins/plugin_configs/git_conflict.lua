@@ -9,23 +9,23 @@ vim.api.nvim_del_user_command('GitConflictListQf')
 -- Keymaps
 -- Fonction personel pour ajouter les conflit dans la quickfix
 vim.keymap.set('n', '<leader>lgc', '<cmd>GitConflicts<cr>',
-	{ desc = '(GIT) Liste TOUS les conflits' })
+	{ desc = '(GIT) List ALL conflicts' })
 -- Navigation fichiers (quickfix)
 vim.keymap.set('n', ']q', '<cmd>cnext<cr>zz',
-	{ desc = '(GIT) Fichier conflit suivant' })
+	{ desc = '(GIT) File next conflict ' })
 vim.keymap.set('n', '[q', '<cmd>cprev<cr>zz',
-	{ desc = '(GIT) Fichier conflit précédent' })
+	{ desc = '(GIT) File previous conflict' })
 -- Navigation conflits (dans le fichier)
 vim.keymap.set('n', ']x', '<cmd>GitConflictNextConflict<cr>',
-	{ desc = '(GIT) Conflit suivant' })
+	{ desc = '(GIT) Next conflict' })
 vim.keymap.set('n', '[x', '<cmd>GitConflictPrevConflict<cr>',
-	{ desc = '(GIT) Conflit précédent' })
+	{ desc = '(GIT) Previous conflict' })
 -- Résolution
 vim.keymap.set('n', '<leader>co', '<cmd>GitConflictChooseOurs<cr>',
-	{ desc = '(GIT) Garder notre version' })
+	{ desc = '(GIT) Keep our version' })
 vim.keymap.set('n', '<leader>ct', '<cmd>GitConflictChooseTheirs<cr>',
-	{ desc = '(GIT) Garder leur version' })
+	{ desc = '(GIT) Keep there version' })
 vim.keymap.set('n', '<leader>cb', '<cmd>GitConflictChooseBoth<cr>',
-	{ desc = '(GIT) Garder les deux' })
+	{ desc = '(GIT) Keep both' })
 vim.keymap.set('n', '<leader>cn', '<cmd>GitConflictChooseNone<cr>',
-	{ desc = '(GIT) Garder aucun' })
+	{ desc = '(GIT) Keep none' })
