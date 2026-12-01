@@ -8,7 +8,7 @@ bash
 
 ```bash
 cd ~
-git clone https://github.com/Lachignol/nvim/
+git clone https://github.com/Lachignol/nvim
 ```
 
 ### 2\. Installer GNU Stow
