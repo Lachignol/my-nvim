@@ -10,7 +10,7 @@ bash
 
 ```bash
 cd ~
-git clone https://github.com/Lachignol/my-nvim
+git clone https://github.com/Lachignol/nvim
 ```
 
 ### 2\. Installer GNU Stow
@@ -56,7 +56,7 @@ Utiliser Stow pour créer les liens des configurations souhaitées :
 bash
 
 ```bash
-stow my-nvim
+stow nvim
 stow tmux
 stow zsh
 ```
