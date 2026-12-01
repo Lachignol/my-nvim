@@ -37,7 +37,7 @@ vim.pack.add({
 	-- { src = "https://github.com/nvim-mini/mini.test" },
 
 	-- Decommenter pour typst
-	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
+	-- { src = "https://github.com/chomosuke/typst-preview.nvim" },
 
 	-- Decommenter pour dactilo
 	-- { src = "https://github.com/nvzone/typr" },
@@ -95,7 +95,7 @@ require("plugins.plugin_configs.tmux")
 -- require("plugins.plugin_configs.typr")
 
 -- Decommenter pour typst (language comme markdown et latex)
-require("plugins.plugin_configs.typst-preview")
+-- require("plugins.plugin_configs.typst-preview")
 
 
 -- require("plugins.plugin_configs.boilerplate")
