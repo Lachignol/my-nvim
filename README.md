@@ -47,6 +47,7 @@ Utiliser Stow pour créer les liens des configurations souhaitées :
 bash
 
 ```bash
-stow nvim
+cd ~/nvim
+stow .
 
 ```
