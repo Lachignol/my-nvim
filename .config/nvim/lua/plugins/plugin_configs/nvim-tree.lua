@@ -2,15 +2,13 @@
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
 
--- Activer les couleurs vraies
-vim.opt.termguicolors = true
-
--- Configuration nvim-tree
 require("nvim-tree").setup({
 	view = {
 		width = 35,
 		adaptive_size = true,
+		side = "right",
 	},
+
 	renderer = {
 		icons = {
 			show = {
@@ -20,20 +18,27 @@ require("nvim-tree").setup({
 				git = true,
 			},
 		},
-		highlight_git = true,
+		highlight_git = "all",
 	},
+
 	update_focused_file = {
 		enable = true,
-		update_root = true,
+		update_root = {
+			enable = true,
+		},
 	},
+
 	git = {
 		enable = true,
 		ignore = false,
 	},
+
 	filters = {
 		dotfiles = false,
 	},
 })
 
 -- Raccourcis clavier
-vim.keymap.set("n", "<leader>to", ":NvimTreeToggle<CR>", { desc = "Toggle nvim-tree" })
+vim.keymap.set("n", "<leader>to", "<cmd>NvimTreeToggle<CR>", {
+	desc = "Toggle nvim-tree",
+})
