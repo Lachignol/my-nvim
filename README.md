@@ -49,5 +49,4 @@ bash
 ```bash
 cd ~/nvim
 stow .
-
 ```
